@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-swaplabel"
+description = "swaplabel(8)-compatible swap area label/UUID display and modification"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+
+[contract]
+provides = ["sigmaos-swaplabel", "swaplabel", "swap-label"]
+depends_on = []
+
+[maturity]
+level = "stable"
