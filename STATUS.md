@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-swaplabel
+# STATUS — SigmaOS-swaplabel
 
 - **State:** implemented, oracle-verified, published.
 - **Fidelity:** byte-identical vs util-linux 2.41.3 `swaplabel(8)`

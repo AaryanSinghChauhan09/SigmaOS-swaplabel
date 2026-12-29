@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-swaplabel
+# SigmaOS-swaplabel
 
 `swaplabel(8)`-compatible utility for SigmaOS — display or change the
 label or UUID of a swap area.
