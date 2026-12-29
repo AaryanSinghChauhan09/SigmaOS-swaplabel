@@ -1,4 +1,4 @@
-# AGENTS.md — swaplabel
+# AGENTS.md — SigmaOS-swaplabel
 
 ## Build & Test
 
