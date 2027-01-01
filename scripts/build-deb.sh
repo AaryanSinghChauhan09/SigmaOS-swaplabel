@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: swaplabel — display or change swap area label/UUID (util-linux port)
- SigmaOS component: swaplabel — display or change swap area label/UUID (util-linux port)
+ SigmaOS component: SigmaOS component: swaplabel — display or change swap area label/UUID (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
