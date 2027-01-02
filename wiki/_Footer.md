@@ -1,0 +1,1 @@
+**SigmaOS-swaplabel** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-swaplabel) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-swaplabel/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
