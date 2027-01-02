@@ -1,6 +1,7 @@
 ## SigmaOS-swaplabel
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-swaplabel — Development Plan
 - [swaplabel_Wiki](swaplabel_Wiki.md) — SigmaOS-swaplabel Component Wiki
 
 ## Fleet
